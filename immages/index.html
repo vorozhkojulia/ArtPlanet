@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArtPlanet — Kreativität für jedes Alter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Comfortaa:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=27">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="top">
+    <!-- Logo hero: 1/4 of viewport, tiled banner-bg background -->
+    <div class="logo-hero">
+      <a href="#top" class="brand__logo">
+        <img src="logo_artplanet_sm.png" alt="ArtPlanet">
+      </a>
+    </div>
+
+  </header>
+
+  <!-- Sticky top bar: stays at the top on scroll -->
+  <div class="topbar">
+    <div class="topbar__inner">
+      <!-- Social icons (left) -->
+      <ul class="socials" aria-label="Social media">
+        <li><a href="#" class="social social--ig" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1 0 18.6 12 6.6 6.6 0 0 0 12 5.4zm0 10.9A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.8-11.2a1.5 1.5 0 1 1-1.5-1.5 1.5 1.5 0 0 1 1.5 1.5z"/></svg>
+        </a></li>
+        <li><a href="#" class="social social--yt" aria-label="YouTube">
+          <svg viewBox="0 0 24 24"><path d="M23 7.5a3 3 0 0 0-2.1-2.1C19 4.9 12 4.9 12 4.9s-7 0-8.9.5A3 3 0 0 0 1 7.5 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.5a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.5zM9.8 15.3V8.7l5.7 3.3z"/></svg>
+        </a></li>
+        <li><a href="#" class="social social--fb" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>
+        </a></li>
+        <li><a href="#" class="social social--tg" aria-label="Telegram">
+          <svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.6 19.8c-.2 1.1-.9 1.4-1.8.9l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.4l-4.8-1.5c-1-.3-1.1-1 .2-1.5l18.7-7.2c.9-.3 1.6.2 1.4 1.1z"/></svg>
+        </a></li>
+        <li><a href="#" class="social social--wa" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.9 5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.4-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8.9-.3.2-.6.1a6.7 6.7 0 0 1-2-1.2 7.5 7.5 0 0 1-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.5.3-.5a.5.5 0 0 0 0-.5c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.5 4 5.1 5.1 0 0 0 3.1.6 2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+        </a></li>
+      </ul>
+
+      <!-- Menu (center) -->
+      <nav class="menu" aria-label="Hauptmenü">
+        <a href="#top" data-spy="#top" data-i18n="nav.home">Startseite</a>
+        <a href="#courses" data-spy="#courses" data-i18n="nav.courses">Kurse</a>
+        <a href="#kalender" data-spy="#kalender" data-i18n="nav.calendar">Kalender</a>
+        <a href="#about" data-spy="#about" data-i18n="nav.about">Über mich</a>
+        <a href="#contact" data-spy="#contact" data-i18n="nav.contact">Kontakt</a>
+      </nav>
+
+      <!-- Language switch (right) -->
+      <div class="lang" role="group" aria-label="Sprache wählen">
+        <button class="lang__btn is-active" data-lang="de" aria-label="Deutsch" title="Deutsch">
+          <span class="flag flag--de"></span>
+        </button>
+        <button class="lang__btn" data-lang="uk" aria-label="Українська" title="Українська">
+          <span class="flag flag--ua"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= BANNER / SLIDER ================= -->
+  <div class="banner-band">
+  <section class="banner" aria-label="Galerie">
+    <div class="strip" id="strip">
+      <div class="slide" data-course="petrykivka">
+        <div class="slide__frame"><img src="petrykivka.png" alt="Petrykivka Malerei"></div>
+        <button class="slide__cap">
+          <span class="slide__cap-badge" data-i18n="slide.petrykivkaNote">для дорослих</span>
+          <span class="slide__cap-title" data-i18n="slide.petrykivka">Петриківський розпис</span>
+          <span class="slide__cap-more" data-i18n="courses.detail">Дізнатись більше</span>
+        </button>
+      </div>
+      <div class="slide" data-course="chenille">
+        <div class="slide__frame"><img src="sinelnyj-drit.png" alt="Chenilledraht Blumen"></div>
+        <button class="slide__cap">
+          <span class="slide__cap-badge" data-i18n="slide.sinelnyjNote">для дітей</span>
+          <span class="slide__cap-title" data-i18n="slide.sinelnyj">Вироби з синельного дроту</span>
+          <span class="slide__cap-more" data-i18n="courses.detail">Дізнатись більше</span>
+        </button>
+      </div>
+      <div class="slide" data-course="stickerei">
+        <div class="slide__frame"><img src="3d-vyshivka.png" alt="3D Stickerei"></div>
+        <button class="slide__cap">
+          <span class="slide__cap-badge" data-i18n="slide.vyshyvkaNote">для дорослих</span>
+          <span class="slide__cap-title" data-i18n="slide.vyshyvka">3Д мікровишивка</span>
+          <span class="slide__cap-more" data-i18n="courses.detail">Дізнатись більше</span>
+        </button>
+      </div>
+      <div class="slide" data-course="cards">
+        <div class="slide__frame"><img src="3d-cards.png" alt="3D Karten"></div>
+        <button class="slide__cap">
+          <span class="slide__cap-badge" data-i18n="slide.cardsNote">діти, дорослі</span>
+          <span class="slide__cap-title" data-i18n="slide.cards">Pop up 3D cards</span>
+          <span class="slide__cap-more" data-i18n="courses.detail">Дізнатись більше</span>
+        </button>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <!-- ================= COURSES (zig-zag 2 columns) ================= -->
+  <section class="courses" id="courses">
+    <!-- heading + lead on the #FBF6F0 band -->
+    <div class="courses__band">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="courses.title">Kurse</h2>
+          <p data-i18n="courses.lead">Wählen Sie Ihren Bereich und melden Sie sich für den nächsten Termin an.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- tabs straddle the cream/white edge -->
+    <div class="tabs" role="tablist">
+      <button class="tab is-active" data-tab="all" role="tab" data-i18n="courses.tabAll">Alle Kurse</button>
+      <button class="tab" data-tab="adults" role="tab" data-i18n="courses.tabAdults">Für Erwachsene</button>
+      <button class="tab" data-tab="kids" role="tab" data-i18n="courses.tabKids">Für Kinder</button>
+    </div>
+
+    <div class="kurs-rows" id="kursRows"></div>
+    <div class="container">
+      <div class="pager" id="kursPager"></div>
+    </div>
+  </section>
+
+  <!-- ================= KALENDER ================= -->
+  <section class="kalender-sec" id="kalender">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-i18n="calendar.title">Kalender</h2>
+      </div>
+      <div class="tabs tabs--kalender" role="tablist">
+        <button class="tab is-active" data-caltab="all" role="tab" data-i18n="courses.tabAll">Alle Kurse</button>
+        <button class="tab" data-caltab="adults" role="tab" data-i18n="courses.tabAdults">Für Erwachsene</button>
+        <button class="tab" data-caltab="kids" role="tab" data-i18n="courses.tabKids">Für Kinder</button>
+      </div>
+      <div class="kalender-layout">
+        <aside class="calendar" id="mainCal" aria-label="Termine"></aside>
+        <div class="kalender-side">
+          <div class="kalender-list">
+            <h3 data-i18n="calendar.legend">Geplante Meisterklasse</h3>
+            <ul class="calendar__list" id="mainCalList"></ul>
+          </div>
+          <div class="kalender-address">
+            <h3 data-i18n="calendar.addressTitle">Adresse</h3>
+            <p class="kalender-address__row">
+              <span class="kalender-address__ic" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              </span>
+              <span class="kalender-address__name">ArtPlanet Studio</span>
+            </p>
+            <p class="kalender-address__lines">Reformationspl. 13<br>13597 Berlin, Spandau</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-i18n="about.title">Über mich</h2>
+      </div>
+    </div>
+    <div class="about__card">
+        <div class="about__text">
+          <p class="about__greeting"><span data-i18n="about.greeting">Hallo, ich bin</span> <span class="about__name">Julia</span> <span class="about__heart">♡</span></p>
+          <p class="about__desc" data-i18n="about.text">Ich bin Designerin mit langjähriger Erfahrung und biete kreative Meisterklassen für Erwachsene und Kinder an. Kunst ist Kunsttherapie — ich freue mich, euch in meinen Meisterklassen zu sehen.</p>
+          <a href="#contact" class="about__btn">Contact Me</a>
+          <ul class="socials about__socials" aria-label="Social media">
+            <li><a href="#" class="social social--ig" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1 0 18.6 12 6.6 6.6 0 0 0 12 5.4zm0 10.9A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.8-11.2a1.5 1.5 0 1 1-1.5-1.5 1.5 1.5 0 0 1 1.5 1.5z"/></svg>
+            </a></li>
+            <li><a href="#" class="social social--yt" aria-label="YouTube">
+              <svg viewBox="0 0 24 24"><path d="M23 7.5a3 3 0 0 0-2.1-2.1C19 4.9 12 4.9 12 4.9s-7 0-8.9.5A3 3 0 0 0 1 7.5 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.5a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.5zM9.8 15.3V8.7l5.7 3.3z"/></svg>
+            </a></li>
+            <li><a href="#" class="social social--fb" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>
+            </a></li>
+            <li><a href="#" class="social social--tg" aria-label="Telegram">
+              <svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.6 19.8c-.2 1.1-.9 1.4-1.8.9l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.4l-4.8-1.5c-1-.3-1.1-1 .2-1.5l18.7-7.2c.9-.3 1.6.2 1.4 1.1z"/></svg>
+            </a></li>
+            <li><a href="#" class="social social--wa" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.9 5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.4-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8.9-.3.2-.6.1a6.7 6.7 0 0 1-2-1.2 7.5 7.5 0 0 1-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.5.3-.5a.5.5 0 0 0 0-.5c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.5 4 5.1 5.1 0 0 0 3.1.6 2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+            </a></li>
+          </ul>
+        </div>
+        <div class="about__media">
+          <div class="about__pic">
+            <img class="about__pic-flack" data-src="about_me_flack.png" alt="">
+            <img class="about__pic-julia" data-src="about_me_julia.png" alt="Julia">
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__form">
+        <h2 data-i18n="contact.title">Kontakt</h2>
+        <p data-i18n="contact.lead">Hinterlassen Sie Ihre E-Mail und wir melden uns mit den nächsten freien Plätzen.</p>
+        <form id="contactForm" novalidate>
+          <div class="contact__cols">
+            <label class="field">
+              <span data-i18n="contact.nameLabel">Name</span>
+              <input type="text" name="name" data-i18n-ph="contact.namePh" placeholder="Ihr Name">
+            </label>
+            <label class="field">
+              <span data-i18n="contact.emailLabel">E-Mail</span>
+              <input type="email" name="email" required data-i18n-ph="contact.emailPh" placeholder="ihre@email.com">
+            </label>
+          </div>
+          <label class="field">
+            <span data-i18n="contact.msgLabel">Nachricht</span>
+            <textarea name="message" rows="4" data-i18n-ph="contact.msgPh" placeholder="Welcher Kurs interessiert Sie?"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary" data-i18n="contact.send">Absenden</button>
+          <p class="form-note" id="formNote" hidden data-i18n="contact.thanks">Danke! Wir melden uns bald bei Ihnen.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COURSE MODAL ================= -->
+  <div class="modal" id="courseModal" hidden>
+    <div class="modal__overlay" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true">
+      <button class="modal__close" data-close aria-label="Schließen">×</button>
+      <div class="modal__media"><img id="modalImg" src="" alt=""></div>
+      <div class="modal__content">
+        <span class="kurs-row__cat" id="modalCat"></span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <ul class="modal__meta" id="modalMeta"></ul>
+        <button class="btn btn--primary" id="modalNext" data-i18n="courses.nextBtn">Nächste Kurse</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER CONTACTS ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <ul class="footer__contacts">
+        <li>
+          <span class="footer__ic">✉</span>
+          <a href="mailto:hello@artplanet.studio">hello@artplanet.studio</a>
+        </li>
+        <li>
+          <span class="footer__ic">
+            <svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.6 19.8c-.2 1.1-.9 1.4-1.8.9l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.4l-4.8-1.5c-1-.3-1.1-1 .2-1.5l18.7-7.2c.9-.3 1.6.2 1.4 1.1z"/></svg>
+          </span>
+          <a href="https://t.me/artplanet" target="_blank" rel="noopener">@artplanet</a>
+        </li>
+        <li>
+          <span class="footer__ic">
+            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.9 5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+          </span>
+          <a href="https://wa.me/4915123456789" target="_blank" rel="noopener">+49 151 234 567 89</a>
+        </li>
+      </ul>
+      <p class="footer__copy">© 2026 ArtPlanet — <span data-i18n="footer.tagline">Kreativität für jedes Alter</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js?v=17"></script>
+</body>
+</html>
