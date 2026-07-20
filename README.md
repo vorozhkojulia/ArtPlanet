@@ -15,18 +15,6 @@ DIY Courses/
 
 All image paths in `index.html`, `styles.css`, and `script.js` point to `immages/...` — the `immages` folder itself contains only images, no code.
 
-## Running locally
-
-The site is static, so any http server from the `DIY Courses` root will do:
-
-```bash
-python -m http.server 5599
-```
-
-then open `http://localhost:5599`.
-
-Opening `index.html` directly via `file://` also works for the layout, but serving it through a server is closer to how it will behave on hosting.
-
 ## Main sections
 
 - **Header / topbar** — logo, social links, menu with scroll-spy, language switch (DE / UK).
