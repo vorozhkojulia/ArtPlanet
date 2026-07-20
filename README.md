@@ -28,7 +28,3 @@ All image paths in `index.html`, `styles.css`, and `script.js` point to `immages
 ## Multilingual support
 
 All interface text (aside from user-entered form content) is driven by the `I18N` dictionary in `script.js` (`de` / `uk`). Language is switched via the flag buttons in the topbar.
-
-## Note on `immages/`
-
-Besides the images actually used on the site, the folder also holds source/draft files (`.psd`, `Screenshot*.png`, `ref.png`, etc.) — these aren't wired into the site, they're leftover design working files.
