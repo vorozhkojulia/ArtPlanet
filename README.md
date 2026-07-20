@@ -1,46 +1,46 @@
 # ArtPlanet — Kreativität für jedes Alter
 
-Односторінковий лендинг студії творчих майстер-класів ArtPlanet (Berlin). Статичний сайт без збірки: чистий HTML/CSS/JS.
+A single-page landing site for the ArtPlanet creative workshop studio (Berlin). Static site, no build step: plain HTML/CSS/JS.
 
-## Структура проєкту
+## Project structure
 
 ```
 DIY Courses/
-├── index.html      — розмітка сторінки
-├── styles.css       — усі стилі
-├── script.js        — уся логіка (i18n, слайдер, курси, календар, форма, анімації)
-├── immages/         — усі зображення сайту (логотип, банер, фото курсів, about-секція)
+├── index.html      — page markup
+├── styles.css       — all styles
+├── script.js        — all logic (i18n, slider, courses, calendar, form, animations)
+├── immages/         — all site images (logo, banner, course photos, about section)
 └── README.md
 ```
 
-Усі шляхи до зображень в `index.html`, `styles.css` та `script.js` вказують на `immages/...` — сама папка `immages` містить лише картинки, без коду.
+All image paths in `index.html`, `styles.css`, and `script.js` point to `immages/...` — the `immages` folder itself contains only images, no code.
 
-## Як запустити локально
+## Running locally
 
-Сайт статичний, тож достатньо будь-якого http-сервера з кореня `DIY Courses`:
+The site is static, so any http server from the `DIY Courses` root will do:
 
 ```bash
 python -m http.server 5599
 ```
 
-і відкрити `http://localhost:5599`.
+then open `http://localhost:5599`.
 
-Пряме відкриття `index.html` через `file://` теж працює для верстки, але краще через сервер — так само, як буде на хостингу.
+Opening `index.html` directly via `file://` also works for the layout, but serving it through a server is closer to how it will behave on hosting.
 
-## Основні секції сторінки
+## Main sections
 
-- **Header / topbar** — лого, соцмережі, меню з scroll-spy, перемикач мови (DE / UK).
-- **Banner** — карусель із 4 напрямками (Petrykivka, синельний дріт, 3D-вишивка, 3D-листівки).
-- **Kurse** — картки курсів із фільтром за табами (усі / для дорослих / для дітей) і модальним вікном з деталями.
-- **Kalender** — календар найближчих майстер-класів, теж фільтрується табами за аудиторією курсу; наведення на дату показує попап з фото/описом.
-- **Über mich** — блок про Julia з декоративною анімацією (плашка + фото), фото збільшується при наведенні; іконки соцмереж під кнопкою Contact Me.
-- **Kontakt** — форма зворотного зв'язку (без бекенду, лише клієнтська валідація/повідомлення).
-- **Footer** — контакти (email, Telegram, WhatsApp).
+- **Header / topbar** — logo, social links, menu with scroll-spy, language switch (DE / UK).
+- **Banner** — carousel with 4 course highlights (Petrykivka painting, chenille wire, 3D embroidery, 3D cards).
+- **Kurse** — course cards filtered by tabs (all / adults / kids) with a detail modal.
+- **Kalender** — upcoming master-class calendar, also filterable by the same audience tabs; hovering a date shows a popup with photo/description.
+- **Über mich** — the "about Julia" block with a decorative splash + photo animation (photo zooms on hover); social icons under the Contact Me button.
+- **Kontakt** — contact form (no backend, client-side validation/message only).
+- **Footer** — contact links (email, Telegram, WhatsApp).
 
-## Мультимовність
+## Multilingual support
 
-Усі тексти інтерфейсу (крім вмісту форми, введеного користувачем) керуються словником `I18N` у `script.js` (`de` / `uk`). Перемикання мови — кнопки прапорців у топбарі.
+All interface text (aside from user-entered form content) is driven by the `I18N` dictionary in `script.js` (`de` / `uk`). Language is switched via the flag buttons in the topbar.
 
-## Примітка щодо `immages/`
+## Note on `immages/`
 
-У папці, крім активно використовуваних зображень, лежать і вихідні/чернеткові файли (`.psd`, `Screenshot*.png`, `ref.png` тощо) — вони не підключені до сайту, а є робочими матеріалами дизайну.
+Besides the images actually used on the site, the folder also holds source/draft files (`.psd`, `Screenshot*.png`, `ref.png`, etc.) — these aren't wired into the site, they're leftover design working files.
